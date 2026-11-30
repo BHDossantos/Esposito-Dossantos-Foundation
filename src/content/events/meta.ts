@@ -13,7 +13,7 @@ export type EventMeta = {
 export const eventsMeta: EventMeta[] = [
   {
     slug: 'december-benefit-vatican',
-    isoDate: '2026-12-28',
+    isoDate: '2027-01-13',
     cover: 'from-[#3a2a1e] via-navy-800 to-navy-900',
     status: 'soon'
   },
