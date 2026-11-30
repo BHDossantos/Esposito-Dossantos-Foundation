@@ -456,6 +456,23 @@
           "a": "Por supuesto. Puedes gestionar o cancelar tu donación recurrente en cualquier momento; solo contáctanos o utiliza tu cuenta de donante."
         }
       }
+    },
+    "backup": {
+      "title": "Las donaciones con tarjeta están pausadas por unos días",
+      "body": "Estamos terminando una verificación rutinaria con nuestro proveedor de pagos, así que las donaciones con tarjeta, Apple Pay y Google Pay están pausadas unos días. Aun así puedes donar hoy.",
+      "paypal": "Dona con PayPal",
+      "bank": {
+        "title": "Dona por transferencia bancaria",
+        "accountName": "Titular",
+        "bankName": "Banco",
+        "reference": "Concepto",
+        "referenceValue": "Donación + tu nombre",
+        "receipt": "Después de tu transferencia, escribe a {email} para que podamos agradecerte y enviarte tu recibo."
+      },
+      "contactAlso": "¿Preguntas, o prefieres otra forma de donar? Escribe a",
+      "contactOnly": "Para donar por transferencia, escríbenos y te responderemos con nuestros datos bancarios:",
+      "mailSubject": "Donación Giving Tuesday",
+      "thanks": "Gracias por tu paciencia y tu generosidad."
     }
   },
   "impact": {

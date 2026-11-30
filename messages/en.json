@@ -456,6 +456,23 @@
           "a": "Of course. You can manage or cancel your recurring donation at any time — just contact us or use your donor account."
         }
       }
+    },
+    "backup": {
+      "title": "Card giving is briefly paused",
+      "body": "We're finishing a routine check with our payment provider, so card, Apple Pay and Google Pay gifts are paused for a few days. You can still give today.",
+      "paypal": "Give with PayPal",
+      "bank": {
+        "title": "Give by bank transfer",
+        "accountName": "Account name",
+        "bankName": "Bank",
+        "reference": "Reference",
+        "referenceValue": "Donation + your name",
+        "receipt": "After your transfer, email {email} so we can thank you and send your receipt."
+      },
+      "contactAlso": "Questions, or prefer another way to give? Email",
+      "contactOnly": "To give by bank transfer, email us and we'll reply with our bank details:",
+      "mailSubject": "Giving Tuesday donation",
+      "thanks": "Thank you for your patience and your generosity."
     }
   },
   "impact": {
