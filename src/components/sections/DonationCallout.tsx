@@ -2,6 +2,8 @@ import { useTranslations } from 'next-intl';
 import { Section } from '@/components/Section';
 import Reveal from '@/components/Reveal';
 import DonateForm from '@/components/forms/DonateForm';
+import BackupGiving from '@/components/donate/BackupGiving';
+import { CARD_GIVING_PAUSED } from '@/lib/givingFallback';
 
 export default function DonationCallout() {
   const t = useTranslations('home.donate');
@@ -25,7 +27,7 @@ export default function DonationCallout() {
           </ul>
         </Reveal>
         <Reveal delay={120}>
-          <DonateForm />
+          {CARD_GIVING_PAUSED ? <BackupGiving /> : <DonateForm />}
         </Reveal>
       </div>
     </Section>
