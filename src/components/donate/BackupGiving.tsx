@@ -6,17 +6,25 @@ const CONTACT_EMAIL = 'info@espositodossantosfoundation.org';
 // Shown on /donate in place of the card form while card giving is paused.
 export default function BackupGiving() {
   const t = useTranslations('donate.backup');
-  const { paypalUrl, bank } = backupGiving();
-  const hasOption = Boolean(paypalUrl || bank);
+  const { stripeLinkUrl, paypalUrl, bank } = backupGiving();
+  const hasOption = Boolean(stripeLinkUrl || paypalUrl || bank);
 
   return (
     <div className="rounded-2xl border border-navy/10 bg-warmwhite p-6 shadow-sm sm:p-8" role="region" aria-labelledby="backup-giving-title">
-      <h3 id="backup-giving-title" className="text-xl">{t('title')}</h3>
-      <p className="mt-3 text-softgray">{t('body')}</p>
+      <h3 id="backup-giving-title" className="text-xl">{stripeLinkUrl ? t('online.title') : t('title')}</h3>
+      <p className="mt-3 text-softgray">{stripeLinkUrl ? t('online.body') : t('body')}</p>
+
+      {stripeLinkUrl ? (
+        <div className="mt-6">
+          <a href={stripeLinkUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center">
+            {t('online.button')}
+          </a>
+        </div>
+      ) : null}
 
       {paypalUrl ? (
         <div className="mt-6">
-          <a href={paypalUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center">
+          <a href={paypalUrl} target="_blank" rel="noopener noreferrer" className={`${stripeLinkUrl ? 'btn-secondary' : 'btn-primary'} w-full text-center`}>
             {t('paypal')}
           </a>
         </div>

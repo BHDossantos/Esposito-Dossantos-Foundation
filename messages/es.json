@@ -472,7 +472,12 @@
       "contactAlso": "¿Preguntas, o prefieres otra forma de donar? Escribe a",
       "contactOnly": "Para donar por transferencia, escríbenos y te responderemos con nuestros datos bancarios:",
       "mailSubject": "Donación Giving Tuesday",
-      "thanks": "Gracias por tu paciencia y tu generosidad."
+      "thanks": "Gracias por tu paciencia y tu generosidad.",
+      "online": {
+        "title": "Dona en línea de forma segura",
+        "body": "Elige tu importe en nuestra página segura de Stripe. Aceptamos tarjeta, Apple Pay y Google Pay.",
+        "button": "Dona ahora"
+      }
     }
   },
   "impact": {

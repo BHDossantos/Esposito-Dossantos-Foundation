@@ -472,7 +472,12 @@
       "contactAlso": "Questions, or prefer another way to give? Email",
       "contactOnly": "To give by bank transfer, email us and we'll reply with our bank details:",
       "mailSubject": "Giving Tuesday donation",
-      "thanks": "Thank you for your patience and your generosity."
+      "thanks": "Thank you for your patience and your generosity.",
+      "online": {
+        "title": "Give securely online",
+        "body": "Choose your amount on our secure Stripe page. Card, Apple Pay and Google Pay are accepted.",
+        "button": "Give now"
+      }
     }
   },
   "impact": {

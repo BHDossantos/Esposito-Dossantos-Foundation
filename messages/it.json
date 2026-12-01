@@ -472,7 +472,12 @@
       "contactAlso": "Domande, o preferisci un altro modo per donare? Scrivi a",
       "contactOnly": "Per donare con bonifico, scrivici e ti risponderemo con le nostre coordinate bancarie:",
       "mailSubject": "Donazione Giving Tuesday",
-      "thanks": "Grazie per la pazienza e per la tua generosità."
+      "thanks": "Grazie per la pazienza e per la tua generosità.",
+      "online": {
+        "title": "Dona online in sicurezza",
+        "body": "Scegli l'importo sulla nostra pagina sicura Stripe. Accettiamo carte, Apple Pay e Google Pay.",
+        "button": "Dona ora"
+      }
     }
   },
   "impact": {

@@ -11,6 +11,8 @@ export const CARD_GIVING_PAUSED = true;
 // BANK DETAILS AND PAYPAL: BRUNO TO FILL IN, in Vercel → Settings →
 // Environment Variables (Production), then redeploy. Do not commit them here.
 //
+//   NEXT_PUBLIC_STRIPE_DONATE_LINK_URL    a Stripe Payment Link from the LIVE Stripe
+//                                         dashboard (https://buy.stripe.com/...)
 //   NEXT_PUBLIC_PAYPAL_DONATE_URL         the Foundation's own PayPal donate link
 //   NEXT_PUBLIC_DONATION_BANK_ACCOUNT_NAME  account holder (the Foundation)
 //   NEXT_PUBLIC_DONATION_BANK_IBAN          IBAN
@@ -35,6 +37,21 @@ function paypalUrl(): string | null {
   }
 }
 
+// Stripe Payment Link (hosted by Stripe, made in the live dashboard). Lets
+// card / Apple Pay / Google Pay gifts go through without the site's own
+// checkout, whose keys may point at a test account.
+function stripeLinkUrl(): string | null {
+  const raw = clean(process.env.NEXT_PUBLIC_STRIPE_DONATE_LINK_URL);
+  if (!raw) return null;
+  try {
+    const url = new URL(raw);
+    const okHost = url.hostname === 'buy.stripe.com' || url.hostname === 'donate.stripe.com';
+    return url.protocol === 'https:' && okHost ? url.toString() : null;
+  } catch {
+    return null;
+  }
+}
+
 export type BankDetails = { accountName: string; iban: string; bic: string; bankName: string };
 
 function bankDetails(): BankDetails | null {
@@ -48,5 +65,5 @@ function bankDetails(): BankDetails | null {
 }
 
 export function backupGiving() {
-  return { paypalUrl: paypalUrl(), bank: bankDetails() };
+  return { stripeLinkUrl: stripeLinkUrl(), paypalUrl: paypalUrl(), bank: bankDetails() };
 }
