@@ -33,7 +33,7 @@ beforeEach(() => {
   mocks.checkout.mockResolvedValue({ url: 'https://checkout.stripe.example/session' });
   mocks.portal.mockResolvedValue({ url: 'https://billing.stripe.example/session' });
 });
-afterEach(() => vi.unstubAllEnvs());
+afterEach(() => { vi.unstubAllEnvs(); vi.doUnmock('@/lib/givingFallback'); });
 
 describe('complete donor summaries', () => {
   it('consumes all customers and history beyond the old 24-charge page; separates currencies and refunds', async () => {
@@ -94,7 +94,18 @@ describe('checkout and billing account ownership', () => {
     expect((await POST(new Request('https://foundation.example/api/portal/manage', { method: 'POST' }))).status).toBe(503);
     expect(mocks.portal).not.toHaveBeenCalled();
   });
+  it('answers not configured and starts no checkout while card giving is paused', async () => {
+    vi.doMock('@/lib/givingFallback', () => ({ CARD_GIVING_PAUSED: true }));
+    const { POST } = await import('@/app/api/checkout/route');
+    const res = await POST(new Request('https://foundation.example/api/checkout', {
+      method: 'POST', body: JSON.stringify({ amount: 10, frequency: 'oneTime', currency: 'eur' })
+    }));
+    expect(res.status).toBe(200);
+    expect(await res.json()).toMatchObject({ ok: false, configured: false });
+    expect(mocks.checkout).not.toHaveBeenCalled();
+  });
   it('uses canonical redirects, creates a customer for one-time gifts, and rejects unsupported currency', async () => {
+    vi.doMock('@/lib/givingFallback', () => ({ CARD_GIVING_PAUSED: false }));
     const { POST } = await import('@/app/api/checkout/route');
     const req = (currency: string) => new Request('https://evil.example/api/checkout', {
       method: 'POST', headers: { origin: 'https://evil.example' },
