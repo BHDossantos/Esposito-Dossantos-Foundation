@@ -456,6 +456,28 @@
           "a": "Certamente. Puoi gestire o annullare la tua donazione ricorrente in qualsiasi momento: contattaci o utilizza il tuo account donatore."
         }
       }
+    },
+    "backup": {
+      "title": "Le donazioni con carta sono momentaneamente sospese",
+      "body": "Stiamo completando una verifica di routine con il nostro fornitore di pagamenti, quindi le donazioni con carta, Apple Pay e Google Pay sono sospese per qualche giorno. Puoi comunque donare oggi.",
+      "paypal": "Dona con PayPal",
+      "bank": {
+        "title": "Dona con bonifico bancario",
+        "accountName": "Intestatario",
+        "bankName": "Banca",
+        "reference": "Causale",
+        "referenceValue": "Donazione + il tuo nome",
+        "receipt": "Dopo il bonifico, scrivi a {email} così possiamo ringraziarti e inviarti la ricevuta."
+      },
+      "contactAlso": "Domande, o preferisci un altro modo per donare? Scrivi a",
+      "contactOnly": "Per donare con bonifico, scrivici e ti risponderemo con le nostre coordinate bancarie:",
+      "mailSubject": "Donazione Giving Tuesday",
+      "thanks": "Grazie per la pazienza e per la tua generosità.",
+      "online": {
+        "title": "Dona online in sicurezza",
+        "body": "Scegli l'importo sulla nostra pagina sicura Stripe. Accettiamo carte, Apple Pay e Google Pay.",
+        "button": "Dona ora"
+      }
     }
   },
   "impact": {

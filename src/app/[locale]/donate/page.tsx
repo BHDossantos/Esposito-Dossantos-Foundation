@@ -5,6 +5,8 @@ import PageHero from '@/components/PageHero';
 import { Section, SectionHeading } from '@/components/Section';
 import Reveal from '@/components/Reveal';
 import DonateForm from '@/components/forms/DonateForm';
+import BackupGiving from '@/components/donate/BackupGiving';
+import { CARD_GIVING_PAUSED } from '@/lib/givingFallback';
 import { buildPageMetadata } from '@/lib/metadata';
 
 export async function generateMetadata({
@@ -39,7 +41,7 @@ function DonateContent() {
             <h2 className="text-2xl">{t('give.title')}</h2>
             <p className="mt-3 text-softgray">{t('give.intro')}</p>
             <div className="mt-6">
-              <DonateForm />
+              {CARD_GIVING_PAUSED ? <BackupGiving /> : <DonateForm />}
             </div>
           </Reveal>
 

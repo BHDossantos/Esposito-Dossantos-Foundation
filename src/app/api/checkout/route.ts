@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { z } from 'zod';
 import { siteOrigin } from '@/lib/siteOrigin';
+import { CARD_GIVING_PAUSED } from '@/lib/givingFallback';
 
 const checkoutSchema = z.object({
   amount: z.coerce.number().int().min(1).max(1_000_000),
@@ -20,6 +21,12 @@ export async function POST(request: Request) {
   const parsed = checkoutSchema.safeParse(body);
   if (!parsed.success) {
     return NextResponse.json({ ok: false, error: 'Validation failed.' }, { status: 422 });
+  }
+
+  // Card giving is paused (see src/lib/givingFallback.ts): answer like an
+  // unconfigured provider so any form shows the friendly "contact us" message.
+  if (CARD_GIVING_PAUSED) {
+    return NextResponse.json({ ok: false, configured: false }, { status: 200 });
   }
 
   const secret = process.env.STRIPE_SECRET_KEY;
