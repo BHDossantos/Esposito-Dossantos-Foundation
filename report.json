@@ -1,0 +1,582 @@
+{
+  "baseUrl": "https://espositodossantosfoundation.org",
+  "generatedAt": "2026-12-03T11:17:49.667Z",
+  "shots": [
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Global Nonprofit Foundation | Empowering Lives. Inspiring Futures. | The Esposito–Dossantos Foundation creates opportunities through education, music, technology, culture, and community impact. | Donate Now | Become a Partner | Explore Our Mission | Scroll | A foundation built on purpose | Global Mission | Scholarships | Music & Arts"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/programs",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Programs | Turning potential into opportunity | Our programs are organized around five pillars — each designed to remove barriers and create lasting change in people's lives. | Support a Program | Apply for Support | Pillar 1 | Education & Scholarships | Academic scholarships, career development, STEM and technology education, and leadership programs that open doors to learning. | Support This Pillar"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/scholarships",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Scholarships | Apply for a scholarship | Opportunity should never be limited by income. If you are ready to learn, lead, or create, we want to help you take the next step. | Full name | * | Email | * | Country | Which area are you applying for? | * | School / institution (optional) | Tell us about yourself and why you are applying | *"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/mission",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Mission, Vision & Values | Why we exist | Opportunity should never be limited by background, income, or geography. Everything we do flows from that single belief. | Our Mission | The Esposito–Dossantos Foundation empowers individuals and communities through education, music, technology, and opportunity. We remove barriers to success by providing scholarships, mentorship, cultural programs, and innovative initiatives that inspire lifelong learning, creativity, leadership, and positive social impact around the world."
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/transparency",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Transparency | Where every gift goes | We believe trust is earned in the open. Here is how we plan to raise and steward funds — and the impact we are working toward. | Figures are illustrative five-year targets for a foundation in formation, not audited results. We will publish verified financials as our programs mature. | FY 2026 | How funds are allocated | Our commitment: the large majority of every gift goes directly to programs. | 78 | % | · | Programs & scholarships | 14 | % | · | Operations & governance | 8 | % | · | Fundra"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "en",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/contact",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/en/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Contact | Let's start a conversation | Whether you want to give, partner, volunteer, or learn more, we would love to hear from you. | Reach us directly | Choose the channel that fits your inquiry, or use the form and we'll route your message to the right team. | General | info@espositodossantosfoundation.org | Partnerships | partners@espositodossantosfoundation.org | Media | media@espositodossantosfoundation.org | Office | Operating globally · By appointment | Full name | *"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/it",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Fondazione no-profit globale | Dare forza alle persone. Ispirare il futuro. | La Esposito–Dossantos Foundation crea opportunità attraverso istruzione, musica, tecnologia, cultura e impatto sulla comunità. | Dona ora | Diventa partner | Scopri la nostra missione | Scorri | Una fondazione fondata su uno scopo | Missione globale | Borse di studio"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/it/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/programs",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Programmi | Trasformare il potenziale in opportunità | I nostri programmi sono organizzati attorno a cinque pilastri, ciascuno pensato per abbattere le barriere e creare un cambiamento duraturo nella vita delle persone. | Sostieni un programma | Richiedi sostegno | Pilastro 1 | Istruzione e borse di studio | Borse di studio accademiche, sviluppo professionale, educazione STEM e tecnologica e programmi di leadership che aprono le porte all'apprendimento."
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/it/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/scholarships",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Borse di Studio | Candidati per una borsa di studio | L'opportunità non dovrebbe mai essere limitata dal reddito. Se sei pronto a imparare, guidare o creare, vogliamo aiutarti a fare il prossimo passo. | Nome completo | * | Email | * | Paese | Per quale area ti candidi? | * | Scuola / istituto (facoltativo)"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/it/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/mission",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Missione, Visione e Valori | Perché esistiamo | L’opportunità non dovrebbe mai essere limitata da origini, reddito o geografia. Tutto ciò che facciamo nasce da questa convinzione. | La Nostra Missione | La Esposito–Dossantos Foundation dà forza a persone e comunità attraverso l’istruzione, la musica, la tecnologia e l’opportunità. Rimuoviamo le barriere al successo offrendo borse di studio, mentorship, programmi culturali e iniziative innovative che ispirano l’apprendimento permanente, la creatività, la leadership e un impatto so"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/it/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/transparency",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Trasparenza | Dove va ogni donazione | Crediamo che la fiducia si conquisti con la trasparenza. Ecco come intendiamo raccogliere e gestire i fondi — e l’impatto che vogliamo raggiungere. | Le cifre sono obiettivi illustrativi a cinque anni per una fondazione in fase di avvio, non risultati certificati. Pubblicheremo dati finanziari verificati man mano che i programmi maturano. | FY 2026 | Come vengono allocati i fondi | Il nostro impegno: la grande maggioranza di ogni donazione va direttamente ai programmi. | 78 | % | · | Program"
+    },
+    {
+      "device": "ios-6.9",
+      "locale": "it",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/it/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/contact",
+      "cookie": "rejected",
+      "file": "out/ios-6.9/it/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Contatti | Iniziamo una conversazione | Che tu voglia donare, collaborare, fare volontariato o saperne di più, saremmo lieti di sentirti. | Contattaci direttamente | Scegli il canale più adatto alla tua richiesta, oppure usa il modulo e indirizzeremo il tuo messaggio al team giusto. | Generale | info@espositodossantosfoundation.org | Partnership | partners@espositodossantosfoundation.org | Media | media@espositodossantosfoundation.org | Sede | Operante a livello globale · Su appuntamento"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Global Nonprofit Foundation | Empowering Lives. Inspiring Futures. | The Esposito–Dossantos Foundation creates opportunities through education, music, technology, culture, and community impact. | Donate Now | Become a Partner | Explore Our Mission | Scroll | A foundation built on purpose"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/programs",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Programs | Turning potential into opportunity | Our programs are organized around five pillars — each designed to remove barriers and create lasting change in people's lives. | Support a Program | Apply for Support | Pillar 1 | Education & Scholarships | Academic scholarships, career development, STEM and technology education, and leadership programs that open doors to learning."
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/scholarships",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Scholarships | Apply for a scholarship | Opportunity should never be limited by income. If you are ready to learn, lead, or create, we want to help you take the next step. | Full name | * | Email | * | Country | Which area are you applying for? | * | School / institution (optional)"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/mission",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Mission, Vision & Values | Why we exist | Opportunity should never be limited by background, income, or geography. Everything we do flows from that single belief. | Our Mission | The Esposito–Dossantos Foundation empowers individuals and communities through education, music, technology, and opportunity. We remove barriers to success by providing scholarships, mentorship, cultural programs, and innovative initiatives that inspire lifelong learning, creativity, leadership, and positive social impact around the world."
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/transparency",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Transparency | Where every gift goes | We believe trust is earned in the open. Here is how we plan to raise and steward funds — and the impact we are working toward. | Figures are illustrative five-year targets for a foundation in formation, not audited results. We will publish verified financials as our programs mature. | FY 2026 | How funds are allocated | Our commitment: the large majority of every gift goes directly to programs. | 78 | % | · | Programs & scholarships | 14 | % | · | Operations & governance | 8 | % | · | Fundra"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "en",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/contact",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/en/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Contact | Let's start a conversation | Whether you want to give, partner, volunteer, or learn more, we would love to hear from you. | Reach us directly | Choose the channel that fits your inquiry, or use the form and we'll route your message to the right team. | General | info@espositodossantosfoundation.org | Partnerships | partners@espositodossantosfoundation.org | Media | media@espositodossantosfoundation.org | Office | Operating globally · By appointment"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/it",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Fondazione no-profit globale | Dare forza alle persone. Ispirare il futuro. | La Esposito–Dossantos Foundation crea opportunità attraverso istruzione, musica, tecnologia, cultura e impatto sulla comunità. | Dona ora | Diventa partner | Scopri la nostra missione | Scorri | Una fondazione fondata su uno scopo"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/it/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/programs",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Programmi | Trasformare il potenziale in opportunità | I nostri programmi sono organizzati attorno a cinque pilastri, ciascuno pensato per abbattere le barriere e creare un cambiamento duraturo nella vita delle persone. | Sostieni un programma | Richiedi sostegno | Pilastro 1 | Istruzione e borse di studio | Borse di studio accademiche, sviluppo professionale, educazione STEM e tecnologica e programmi di leadership che aprono le porte all'apprendimento."
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/it/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/scholarships",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Borse di Studio | Candidati per una borsa di studio | L'opportunità non dovrebbe mai essere limitata dal reddito. Se sei pronto a imparare, guidare o creare, vogliamo aiutarti a fare il prossimo passo. | Nome completo | * | Email | * | Paese | Per quale area ti candidi? | *"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/it/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/mission",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Missione, Visione e Valori | Perché esistiamo | L’opportunità non dovrebbe mai essere limitata da origini, reddito o geografia. Tutto ciò che facciamo nasce da questa convinzione. | La Nostra Missione | La Esposito–Dossantos Foundation dà forza a persone e comunità attraverso l’istruzione, la musica, la tecnologia e l’opportunità. Rimuoviamo le barriere al successo offrendo borse di studio, mentorship, programmi culturali e iniziative innovative che ispirano l’apprendimento permanente, la creatività, la leadership e un impatto so"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/it/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/transparency",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Trasparenza | Dove va ogni donazione | Crediamo che la fiducia si conquisti con la trasparenza. Ecco come intendiamo raccogliere e gestire i fondi — e l’impatto che vogliamo raggiungere. | Le cifre sono obiettivi illustrativi a cinque anni per una fondazione in fase di avvio, non risultati certificati. Pubblicheremo dati finanziari verificati man mano che i programmi maturano. | FY 2026 | Come vengono allocati i fondi | Il nostro impegno: la grande maggioranza di ogni donazione va direttamente ai programmi. | 78 | % | · | Program"
+    },
+    {
+      "device": "ios-6.5",
+      "locale": "it",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/it/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/contact",
+      "cookie": "rejected",
+      "file": "out/ios-6.5/it/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Contatti | Iniziamo una conversazione | Che tu voglia donare, collaborare, fare volontariato o saperne di più, saremmo lieti di sentirti. | Contattaci direttamente | Scegli il canale più adatto alla tua richiesta, oppure usa il modulo e indirizzeremo il tuo messaggio al team giusto. | Generale | info@espositodossantosfoundation.org | Partnership | partners@espositodossantosfoundation.org | Media | media@espositodossantosfoundation.org | Sede | Operante a livello globale · Su appuntamento"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Global Nonprofit Foundation | Empowering Lives. Inspiring Futures. | The Esposito–Dossantos Foundation creates opportunities through education, music, technology, culture, and community impact. | Donate Now | Become a Partner | Explore Our Mission | Scroll | A foundation built on purpose | Global Mission | Scholarships | Music & Arts | Education | Technology | Community Impact"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/programs",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Programs | Turning potential into opportunity | Our programs are organized around five pillars — each designed to remove barriers and create lasting change in people's lives. | Support a Program | Apply for Support | Pillar 1 | Education & Scholarships | Academic scholarships, career development, STEM and technology education, and leadership programs that open doors to learning. | Support This Pillar | Academic Scholarships | Need-"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/scholarships",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Scholarships | Apply for a scholarship | Opportunity should never be limited by income. If you are ready to learn, lead, or create, we want to help you take the next step. | Full name | * | Email | * | Country | Which area are you applying for? | * | School / institution (optional) | Tell us about yourself and why you are applying | * | Save only on a private device: responses remain in this browser until you delete them or submit "
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/mission",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Mission, Vision & Values | Why we exist | Opportunity should never be limited by background, income, or geography. Everything we do flows from that single belief. | Our Mission | The Esposito–Dossantos Foundation empowers individuals and communities through education, music, technology, and opportunity. We remove barriers to success by providing scholarships, mentorship, cultural programs, and innovative initiatives that inspire li"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/transparency",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Transparency | Where every gift goes | We believe trust is earned in the open. Here is how we plan to raise and steward funds — and the impact we are working toward. | Figures are illustrative five-year targets for a foundation in formation, not audited results. We will publish verified financials as our programs mature. | FY 2026 | How funds are allocated | Our commitment: the large majority of every gift goes directly to programs"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "en",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/contact",
+      "cookie": "rejected",
+      "file": "out/ipad-13/en/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Home | Mission | Programs | Impact | Events | Audition | News | Partners | About | Contact | en | Donate | Contact | Let's start a conversation | Whether you want to give, partner, volunteer, or learn more, we would love to hear from you. | Reach us directly | Choose the channel that fits your inquiry, or use the form and we'll route your message to the right team. | General | info@espositodossantosfoundation.org | Partnerships | partners@espositodossantosfoundation.org | Media | media@espositodossantosfoundation.org | Office | Operatin"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/it",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Fondazione no-profit globale | Dare forza alle persone. Ispirare il futuro. | La Esposito–Dossantos Foundation crea opportunità attraverso istruzione, musica, tecnologia, cultura e impatto sulla comunità. | Dona ora | Diventa partner | Scopri la nostra missione | Scorri | Una fondazione fondata su uno scopo | Missione globale | Borse di studio | Musica e arti | Istruzione | Tecnologia | Impatto sulla comunità"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/it/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/programs",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Programmi | Trasformare il potenziale in opportunità | I nostri programmi sono organizzati attorno a cinque pilastri, ciascuno pensato per abbattere le barriere e creare un cambiamento duraturo nella vita delle persone. | Sostieni un programma | Richiedi sostegno | Pilastro 1 | Istruzione e borse di studio | Borse di studio accademiche, sviluppo professionale, educazione STEM e tecnologica e programmi di leadership che apr"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/it/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/scholarships",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Borse di Studio | Candidati per una borsa di studio | L'opportunità non dovrebbe mai essere limitata dal reddito. Se sei pronto a imparare, guidare o creare, vogliamo aiutarti a fare il prossimo passo. | Nome completo | * | Email | * | Paese | Per quale area ti candidi? | * | Scuola / istituto (facoltativo) | Parlaci di te e del motivo della tua candidatura | * | Salva solo su un dispositivo privato: le risposte restano in"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/it/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/mission",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Missione, Visione e Valori | Perché esistiamo | L’opportunità non dovrebbe mai essere limitata da origini, reddito o geografia. Tutto ciò che facciamo nasce da questa convinzione. | La Nostra Missione | La Esposito–Dossantos Foundation dà forza a persone e comunità attraverso l’istruzione, la musica, la tecnologia e l’opportunità. Rimuoviamo le barriere al successo offrendo borse di studio, mentorship, programmi culturali "
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/it/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/transparency",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Trasparenza | Dove va ogni donazione | Crediamo che la fiducia si conquisti con la trasparenza. Ecco come intendiamo raccogliere e gestire i fondi — e l’impatto che vogliamo raggiungere. | Le cifre sono obiettivi illustrativi a cinque anni per una fondazione in fase di avvio, non risultati certificati. Pubblicheremo dati finanziari verificati man mano che i programmi maturano. | FY 2026 | Come vengono allocati i fondi | Il"
+    },
+    {
+      "device": "ipad-13",
+      "locale": "it",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/it/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/contact",
+      "cookie": "rejected",
+      "file": "out/ipad-13/it/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Home | Missione | Programmi | Impatto | Eventi | Audizioni | Notizie | Partner | Chi siamo | Contatti | it | Dona | Contatti | Iniziamo una conversazione | Che tu voglia donare, collaborare, fare volontariato o saperne di più, saremmo lieti di sentirti. | Contattaci direttamente | Scegli il canale più adatto alla tua richiesta, oppure usa il modulo e indirizzeremo il tuo messaggio al team giusto. | Generale | info@espositodossantosfoundation.org | Partnership | partners@espositodossantosfoundation.org | Media | media@espositodossantosfo"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Global Nonprofit Foundation | Empowering Lives. Inspiring Futures. | The Esposito–Dossantos Foundation creates opportunities through education, music, technology, culture, and community impact. | Donate Now | Become a Partner | Explore Our Mission"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/programs",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Programs | Turning potential into opportunity | Our programs are organized around five pillars — each designed to remove barriers and create lasting change in people's lives. | Support a Program | Apply for Support"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/scholarships",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Scholarships | Apply for a scholarship | Opportunity should never be limited by income. If you are ready to learn, lead, or create, we want to help you take the next step. | Full name | *"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/mission",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Mission, Vision & Values | Why we exist | Opportunity should never be limited by background, income, or geography. Everything we do flows from that single belief. | Our Mission"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/transparency",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Transparency | Where every gift goes | We believe trust is earned in the open. Here is how we plan to raise and steward funds — and the impact we are working toward. | Figures are illustrative five-year targets for a foundation in formation, not audited results. We will publish verified financials as our programs mature. | FY 2026"
+    },
+    {
+      "device": "play-phone",
+      "locale": "en",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/contact",
+      "cookie": "rejected",
+      "file": "out/play-phone/en/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Foundation | Menu | Contact | Let's start a conversation | Whether you want to give, partner, volunteer, or learn more, we would love to hear from you. | Reach us directly | Choose the channel that fits your inquiry, or use the form and we'll route your message to the right team."
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "01-home",
+      "url": "https://espositodossantosfoundation.org/it",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/01-home.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Fondazione no-profit globale | Dare forza alle persone. Ispirare il futuro. | La Esposito–Dossantos Foundation crea opportunità attraverso istruzione, musica, tecnologia, cultura e impatto sulla comunità. | Dona ora | Diventa partner | Scopri la nostra missione | Scorri"
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "02-programs",
+      "url": "https://espositodossantosfoundation.org/it/programs",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/programs",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/02-programs.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Programmi | Trasformare il potenziale in opportunità | I nostri programmi sono organizzati attorno a cinque pilastri, ciascuno pensato per abbattere le barriere e creare un cambiamento duraturo nella vita delle persone. | Sostieni un programma | Richiedi sostegno"
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "03-scholarships",
+      "url": "https://espositodossantosfoundation.org/it/scholarships",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/scholarships",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/03-scholarships.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Borse di Studio | Candidati per una borsa di studio | L'opportunità non dovrebbe mai essere limitata dal reddito. Se sei pronto a imparare, guidare o creare, vogliamo aiutarti a fare il prossimo passo. | Nome completo | *"
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "04-mission",
+      "url": "https://espositodossantosfoundation.org/it/mission",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/mission",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/04-mission.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Missione, Visione e Valori | Perché esistiamo | L’opportunità non dovrebbe mai essere limitata da origini, reddito o geografia. Tutto ciò che facciamo nasce da questa convinzione. | La Nostra Missione"
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "05-transparency",
+      "url": "https://espositodossantosfoundation.org/it/transparency",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/transparency",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/05-transparency.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Trasparenza | Dove va ogni donazione | Crediamo che la fiducia si conquisti con la trasparenza. Ecco come intendiamo raccogliere e gestire i fondi — e l’impatto che vogliamo raggiungere. | Le cifre sono obiettivi illustrativi a cinque anni per una fondazione in fase di avvio, non risultati certificati. Pubblicheremo dati finanziari verificati man mano che i programmi maturano."
+    },
+    {
+      "device": "play-phone",
+      "locale": "it",
+      "screen": "06-contact",
+      "url": "https://espositodossantosfoundation.org/it/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/contact",
+      "cookie": "rejected",
+      "file": "out/play-phone/it/06-contact.png",
+      "visibleText": "Skip to content | Esposito | – | Dossantos | Fondazione | Menu | Contatti | Iniziamo una conversazione | Che tu voglia donare, collaborare, fare volontariato o saperne di più, saremmo lieti di sentirti. | Contattaci direttamente | Scegli il canale più adatto alla tua richiesta, oppure usa il modulo e indirizzeremo il tuo messaggio al team giusto."
+    }
+  ],
+  "problems": [],
+  "urls": [
+    {
+      "url": "https://espositodossantosfoundation.org/",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/contact"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/privacy",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/privacy"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/terms",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/terms"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/faq",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/faq"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/it",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/it/contact",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/contact"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/it/privacy",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/it/privacy"
+    },
+    {
+      "url": "https://espositodossantosfoundation.org/api/health",
+      "status": 200,
+      "finalUrl": "https://espositodossantosfoundation.org/api/health"
+    }
+  ]
+}
