@@ -90,6 +90,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
   const t = await getTranslations({ locale, namespace: 'organization' });
+  const tNav = await getTranslations({ locale, namespace: 'nav' });
 
   const orgSchema = {
     '@context': 'https://schema.org',
@@ -116,7 +117,7 @@ export default async function LocaleLayout({
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50
             focus:rounded-full focus:bg-navy focus:px-5 focus:py-2 focus:text-sm focus:text-ivory"
         >
-          Skip to content
+          {tNav('skipToContent')}
         </a>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <ScrollProgress />
