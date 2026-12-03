@@ -111,15 +111,17 @@ async function capture(browser, device, locale) {
     if (cookie !== 'rejected') cookie = await dismissCookies(page, locale.reject);
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(600);
+    const bannerLeft = await page.getByRole('button', { name: locale.reject, exact: true }).isVisible().catch(() => false);
     const text = await visibleText(page);
     const eventHit = text.match(EVENT_TEXT);
     const file = join(dir, `${screen.name}${eventHit ? '-CHECK-EVENT-TEXT' : ''}.png`);
     await page.screenshot({ path: file });
     const shot = { device: device.id, locale: locale.id, screen: screen.name, url, status, finalUrl: page.url(), cookie, file };
-    if (status >= 400 || status === 0) report.problems.push({ ...shot, problem: `HTTP ${status}` });
+    if (status >= 400 || status === 0) report.problems.push({ ...shot, problem: `HTTP ${status}`, fatal: true });
+    if (bannerLeft) report.problems.push({ ...shot, problem: 'cookie banner still visible', fatal: true });
     if (eventHit) report.problems.push({ ...shot, problem: `event text visible: "${eventHit[0]}"` });
     report.shots.push({ ...shot, visibleText: text.slice(0, 600) });
-    console.log(`${device.id}/${locale.id}/${screen.name}: HTTP ${status}${eventHit ? ' (EVENT TEXT)' : ''}`);
+    console.log(`${device.id}/${locale.id}/${screen.name}: HTTP ${status}, cookie banner ${bannerLeft ? 'STILL VISIBLE' : cookie}${eventHit ? ' (EVENT TEXT)' : ''}`);
   }
   await context.close();
 }
@@ -148,6 +150,9 @@ async function evidence(browser) {
     await dismissCookies(page, 'Reject');
     const body = await page.evaluate(() => document.body.innerText);
     writeFileSync(join(OUT_DIR, 'evidence', `${name}.txt`), `HTTP ${response?.status()}\n${page.url()}\n\n${body}`);
+    // Short summary in the log: whether the page offers card checkout, and any dates it shows.
+    const dates = [...new Set(body.match(/\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}\b/g) ?? [])];
+    console.log(`EVIDENCE ${name}: HTTP ${response?.status()}; dates shown: ${dates.join('; ') || 'none'}; card form: ${/Give €\d/.test(body) ? 'yes' : 'no'}; paused notice: ${/briefly paused/i.test(body) ? 'yes' : 'no'}; PayPal button: ${/Give with PayPal/.test(body) ? 'yes' : 'no'}; bank details: ${/IBAN/.test(body) ? 'yes' : 'no'}`);
     await page.screenshot({ path: join(OUT_DIR, 'evidence', `${name}.png`), fullPage: true });
   }
   await context.close();
@@ -182,3 +187,4 @@ try {
 writeFileSync(join(OUT_DIR, 'report.json'), JSON.stringify(report, null, 2));
 console.log(`\n${report.shots.length} screenshots, ${report.problems.length} problems`);
 for (const p of report.problems) console.log(`PROBLEM: ${p.device ?? ''}/${p.locale ?? ''}/${p.screen ?? ''} ${p.problem}`);
+if (report.problems.some((p) => p.fatal)) process.exit(1);
