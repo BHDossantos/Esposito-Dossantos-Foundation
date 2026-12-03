@@ -151,8 +151,12 @@ async function evidence(browser) {
     const body = await page.evaluate(() => document.body.innerText);
     writeFileSync(join(OUT_DIR, 'evidence', `${name}.txt`), `HTTP ${response?.status()}\n${page.url()}\n\n${body}`);
     // Short summary in the log: whether the page offers card checkout, and any dates it shows.
+    const headings = await page.evaluate(() => [...document.querySelectorAll('main h1, main h2, main h3')].map((h) => h.textContent.trim()).filter(Boolean).slice(0, 12).join(' / '));
+    const links = await page.evaluate(() => [...new Set([...document.querySelectorAll('main a[href^="http"]')].map((a) => new URL(a.href).hostname))].join(', '));
+    console.log(`EVIDENCE ${name} headings: ${headings}`);
+    console.log(`EVIDENCE ${name} external link hosts: ${links || 'none'}`);
     const dates = [...new Set(body.match(/\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}\b/g) ?? [])];
-    console.log(`EVIDENCE ${name}: HTTP ${response?.status()}; dates shown: ${dates.join('; ') || 'none'}; card form: ${/Give €\d/.test(body) ? 'yes' : 'no'}; paused notice: ${/briefly paused/i.test(body) ? 'yes' : 'no'}; PayPal button: ${/Give with PayPal/.test(body) ? 'yes' : 'no'}; bank details: ${/IBAN/.test(body) ? 'yes' : 'no'}`);
+    console.log(`EVIDENCE ${name}: HTTP ${response?.status()}; dates shown: ${dates.join('; ') || 'none'}; card form: ${/Give €\d/.test(body) ? 'yes' : 'no'}; paused notice: ${/briefly paused/i.test(body) ? 'yes' : 'no'}; Stripe link block: ${/Give securely online/.test(body) ? 'yes' : 'no'}; PayPal button: ${/Give with PayPal/.test(body) ? 'yes' : 'no'}; bank details: ${/IBAN/.test(body) ? 'yes' : 'no'}`);
     await page.screenshot({ path: join(OUT_DIR, 'evidence', `${name}.png`), fullPage: true });
   }
   await context.close();
