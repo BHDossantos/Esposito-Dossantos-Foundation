@@ -1,0 +1,121 @@
+name: Store screenshots
+
+# Generates App Store / Google Play screenshots of the live site and checks the
+# listing text. Read-only: no secrets, no signing, nothing is uploaded to a store.
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: Site to capture (HTTPS)
+        required: false
+        default: https://espositodossantosfoundation.org
+  pull_request:
+    paths:
+      - 'store/**'
+      - '.github/workflows/store-screenshots.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: store-screenshots-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  listing:
+    name: Listing text limits
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node store/scripts/check-listing.mjs
+
+  screenshots:
+    name: Capture screenshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: store/screenshots
+    env:
+      BASE_URL: ${{ inputs.base_url || 'https://espositodossantosfoundation.org' }}
+      OUT_DIR: out
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node capture.mjs
+      - name: Check pixel sizes
+        run: |
+          python3 - <<'PY'
+          import struct, pathlib, sys
+          want = {'ios-6.9': (1320, 2868), 'ios-6.5': (1284, 2778), 'ipad-13': (2064, 2752), 'play-phone': (1080, 1920)}
+          bad = 0
+          for d, size in want.items():
+              files = sorted(pathlib.Path('out', d).rglob('*.png'))
+              for f in files:
+                  w, h = struct.unpack('>II', f.read_bytes()[16:24])
+                  if (w, h) != size:
+                      bad += 1
+                      print(f'WRONG SIZE {f}: {w}x{h}, expected {size}')
+              print(f'{d}: {len(files)} files')
+          g = pathlib.Path('out/play-feature-graphic.png')
+          if g.exists():
+              print('feature graphic', struct.unpack('>II', g.read_bytes()[16:24]))
+          sys.exit(1 if bad else 0)
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: store-screenshots
+          path: store/screenshots/out/
+          if-no-files-found: error
+          retention-days: 14
+
+  native-facts:
+    name: Native shell facts (permissions, device family)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: npm ci
+      - name: Generate Android project
+        run: |
+          npm run cap:add:android
+          npm run cap:sync -- android
+      - name: Merge Android manifest
+        working-directory: android
+        run: ./gradlew --no-daemon :app:processDebugMainManifest
+      - name: Write facts
+        run: |
+          mkdir -p facts
+          m=$(find android/app/build/intermediates -path '*merged_manifest*' -name AndroidManifest.xml | head -1)
+          echo "merged manifest: $m" > facts/android-permissions.txt
+          grep -o '<uses-permission[^>]*>' "$m" | sort -u >> facts/android-permissions.txt
+          grep -o '<service[^>]*>' "$m" >> facts/android-permissions.txt || true
+          cat facts/android-permissions.txt
+          v=$(node -p "require('./package-lock.json').packages['node_modules/@capacitor/core'].version")
+          (cd facts && npm pack "@capacitor/cli@$v" --silent >/dev/null && tar xzf capacitor-cli-*.tgz package/assets/ios-spm-template.tar.gz \
+            && mkdir -p ios && tar xzf package/assets/ios-spm-template.tar.gz -C ios)
+          grep -h 'TARGETED_DEVICE_FAMILY\|IPHONEOS_DEPLOYMENT_TARGET' facts/ios/App/App.xcodeproj/project.pbxproj | sort -u > facts/ios-device-family.txt
+          cat facts/ios-device-family.txt
+          rm -rf facts/package facts/ios facts/*.tgz
+      - uses: actions/upload-artifact@v7
+        with:
+          name: native-facts
+          path: facts/
+          retention-days: 14

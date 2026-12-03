@@ -1,0 +1,79 @@
+name: Store metadata push (manual)
+
+# Pushes listing text and screenshots to App Store Connect or Google Play.
+# Manual only. It never uploads a build and never submits for review.
+# Needs repository secrets that only the account owner can add:
+#   iOS:  ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (contents of the .p8 file)
+#   Play: PLAY_SERVICE_ACCOUNT_JSON (contents of the service-account JSON key)
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: ios or android
+        required: true
+        type: choice
+        options: [ios, android]
+      screenshots_run_id:
+        description: Run id of a successful "Store screenshots" run whose screenshots you approved
+        required: true
+      app_version:
+        description: iOS version string shown on the store (iOS only)
+        required: false
+        default: '1.0.0'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node store/scripts/check-listing.mjs
+      - uses: actions/download-artifact@v7
+        with:
+          name: store-screenshots
+          run-id: ${{ inputs.screenshots_run_id }}
+          github-token: ${{ github.token }}
+          path: shots
+      - run: node store/scripts/place-screenshots.mjs shots
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - run: gem install fastlane --no-document
+
+      - name: Push App Store metadata and screenshots
+        if: inputs.platform == 'ios'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APP_VERSION: ${{ inputs.app_version }}
+        run: |
+          test -n "$ASC_KEY_ID" && test -n "$ASC_ISSUER_ID" && test -n "$ASC_KEY_P8" || { echo "Add the ASC_* secrets first"; exit 1; }
+          key="$RUNNER_TEMP/asc.json"
+          node -e 'const fs=require("fs");fs.writeFileSync(process.argv[1],JSON.stringify({key_id:process.env.ASC_KEY_ID,issuer_id:process.env.ASC_ISSUER_ID,key:process.env.ASC_KEY_P8,in_house:false}))' "$key"
+          fastlane deliver --api_key_path "$key" \
+            --app_identifier org.espositodossantosfoundation.app --app_version "$APP_VERSION" \
+            --metadata_path store/fastlane/metadata --screenshots_path store/fastlane/screenshots \
+            --skip_binary_upload true --overwrite_screenshots true --submit_for_review false \
+            --run_precheck_before_submit false --force true
+          rm -f "$key"
+
+      - name: Push Google Play listing and screenshots
+        if: inputs.platform == 'android'
+        env:
+          PLAY_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          test -n "$PLAY_JSON" || { echo "Add the PLAY_SERVICE_ACCOUNT_JSON secret first"; exit 1; }
+          key="$RUNNER_TEMP/play.json"
+          printf '%s' "$PLAY_JSON" > "$key"
+          fastlane supply --json_key "$key" --package_name org.espositodossantosfoundation.app \
+            --metadata_path store/fastlane/metadata/android \
+            --skip_upload_apk true --skip_upload_aab true --skip_upload_changelogs true
+          rm -f "$key"
