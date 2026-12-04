@@ -6,15 +6,14 @@ import { emailConfigured, sendEmail } from '@/lib/email';
 export const dynamic = 'force-dynamic';
 
 // Processes due follow-up steps for every lead in an email sequence. Run on a
-// schedule (Vercel Cron via vercel.json, or any scheduler). Authorized by
-// CRON_SECRET, or by Vercel's cron header.
+// schedule (Vercel Cron via vercel.json, or any scheduler). Authorized only by
+// CRON_SECRET: Vercel Cron sends it as "Authorization: Bearer <CRON_SECRET>"
+// when that env var is set. The x-vercel-cron header is not proof (any caller
+// can send it), and a ?secret= query value would end up in request logs.
 function authorized(request: Request): boolean {
-  if (request.headers.get('x-vercel-cron')) return true;
   const secret = process.env.CRON_SECRET;
   if (!secret) return false;
-  const auth = request.headers.get('authorization');
-  const url = new URL(request.url);
-  return auth === `Bearer ${secret}` || url.searchParams.get('secret') === secret;
+  return request.headers.get('authorization') === `Bearer ${secret}`;
 }
 
 export async function GET(request: Request) {
