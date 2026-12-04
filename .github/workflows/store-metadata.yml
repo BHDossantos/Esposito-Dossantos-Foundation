@@ -35,7 +35,7 @@ jobs:
         with:
           node-version: 22
       - run: node store/scripts/check-listing.mjs
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: store-screenshots
           run-id: ${{ inputs.screenshots_run_id }}
