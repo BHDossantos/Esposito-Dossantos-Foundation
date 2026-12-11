@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
-import { applicationSchema, recordLead } from '@/lib/leads';
+import { applicationSchema } from '@/lib/leads';
+import { captureLead, captured } from '@/lib/captureLead';
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -22,14 +23,16 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  try {
-    await recordLead({
+  const result = await captureLead(
+    {
       source: 'application',
       category: parsed.data.type, // 'volunteer' | 'scholarship'
       data: parsed.data,
       receivedAt: new Date().toISOString()
-    });
-  } catch {
+    },
+    { subject: `New ${parsed.data.type} application — ${parsed.data.name}`, title: 'New application' }
+  );
+  if (!captured(result)) {
     return NextResponse.json({ ok: false, error: 'Could not process request.' }, { status: 500 });
   }
 
