@@ -12,7 +12,7 @@ export type EventMeta = {
 
 export const eventsMeta: EventMeta[] = [
   {
-    slug: 'december-benefit-vatican',
+    slug: 'rome-benefit-january-2027',
     isoDate: '2027-01-15',
     cover: 'from-[#3a2a1e] via-navy-800 to-navy-900',
     status: 'soon'
@@ -25,7 +25,7 @@ export const eventsMeta: EventMeta[] = [
   },
   {
     slug: 'charity-concert-series',
-    isoDate: '2026-09-20',
+    isoDate: '',
     cover: 'from-[#1b2e4a] via-navy-800 to-[#0a1830]',
     status: 'recurring'
   },
@@ -37,7 +37,7 @@ export const eventsMeta: EventMeta[] = [
   },
   {
     slug: 'music-masterclasses',
-    isoDate: '2026-07-12',
+    isoDate: '',
     cover: 'from-[#2a2140] via-navy-800 to-navy-900',
     status: 'open'
   },

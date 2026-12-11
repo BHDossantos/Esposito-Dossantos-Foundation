@@ -5,7 +5,7 @@ import { Link } from '@/i18n/navigation';
 import { Section } from '@/components/Section';
 import RsvpForm from '@/components/forms/RsvpForm';
 import { CalendarIcon } from '@/components/Icons';
-import { getAllEventSlugs, getEvent } from '@/content/events';
+import { getAllEventSlugs, getEvent, isPastOneOff } from '@/content/events';
 import type { Locale } from '@/i18n/routing';
 import { breadcrumbSchema } from '@/lib/schema';
 
@@ -24,7 +24,9 @@ export async function generateMetadata({
   return {
     title: event.title,
     description: event.summary,
-    openGraph: { type: 'website', title: event.title, description: event.summary }
+    openGraph: { type: 'website', title: event.title, description: event.summary },
+    // A one-off event whose date has passed stays reachable but out of search results.
+    ...(isPastOneOff(event) ? { robots: { index: false } } : {})
   };
 }
 

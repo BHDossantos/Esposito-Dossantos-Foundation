@@ -1,7 +1,7 @@
 import type { EventContent } from './meta';
 
 const en: EventContent = {
-  'december-benefit-vatican': {
+  'rome-benefit-january-2027': {
     dateLabel: 'January 15, 2027',
     location: 'Rome, Italy',
     title: 'Our First Benefit — with the Sisters of the Vatican',
@@ -24,7 +24,7 @@ const en: EventContent = {
     ]
   },
   'charity-concert-series': {
-    dateLabel: 'From September 2026 · Seasonal',
+    dateLabel: 'Dates to be announced · Seasonal',
     location: 'Multiple cities',
     title: 'Charity Concert Series',
     summary: 'World-class performances that celebrate talent and fund music education.',
@@ -44,7 +44,7 @@ const en: EventContent = {
     ]
   },
   'music-masterclasses': {
-    dateLabel: 'July 12, 2026 · Quarterly',
+    dateLabel: 'Dates to be announced · Quarterly',
     location: 'In person & online',
     title: 'Music Masterclasses',
     summary: 'Intimate sessions where master artists mentor the next generation.',

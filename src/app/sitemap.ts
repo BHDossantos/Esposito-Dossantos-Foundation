@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
 import { getAllSlugs as getPostSlugs } from '@/content/posts';
-import { getAllEventSlugs } from '@/content/events';
+import { getListedEventSlugs } from '@/content/events';
 import { getAllChapterSlugs } from '@/content/chapters';
 import { localizedUrl } from '@/lib/schema';
 
@@ -51,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of getPostSlugs()) {
     entries.push(...entry(`/blog/${slug}`, 0.6, 'monthly'));
   }
-  for (const slug of getAllEventSlugs()) {
+  for (const slug of getListedEventSlugs()) {
     entries.push(...entry(`/events/${slug}`, 0.6, 'weekly'));
   }
   for (const slug of getAllChapterSlugs()) {

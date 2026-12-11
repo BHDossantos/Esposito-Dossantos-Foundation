@@ -40,12 +40,19 @@ describe('events content', () => {
 
   it('hides one-off "coming soon" events once their date has passed', () => {
     expect(isPastOneOff({ isoDate: '2026-11-14', status: 'soon' }, '2026-11-25')).toBe(true);
-    expect(isPastOneOff({ isoDate: '2026-12-28', status: 'soon' }, '2026-11-25')).toBe(false);
+    expect(isPastOneOff({ isoDate: '2027-01-15', status: 'soon' }, '2026-11-25')).toBe(false);
     expect(isPastOneOff({ isoDate: '2026-09-20', status: 'recurring' }, '2026-11-25')).toBe(false);
     expect(isPastOneOff({ isoDate: '', status: 'soon' }, '2026-11-25')).toBe(false);
     const slugs = getAllEvents('en', '2026-11-25').map((e) => e.slug);
     expect(slugs).not.toContain('annual-fundraising-gala');
-    expect(slugs).toContain('december-benefit-vatican');
+    expect(slugs).toContain('rome-benefit-january-2027');
+  });
+
+  it('lists no event with a date that has already passed', () => {
+    const today = '2026-12-11';
+    for (const e of getAllEvents('en', today)) {
+      if (e.isoDate) expect(e.isoDate >= today).toBe(true);
+    }
   });
 });
 
