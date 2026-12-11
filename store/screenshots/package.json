@@ -1,0 +1,12 @@
+{
+  "name": "edf-store-screenshots",
+  "private": true,
+  "description": "Generates App Store / Google Play screenshots of the live site. Kept separate from the website's dependencies.",
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
