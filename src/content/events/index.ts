@@ -48,3 +48,8 @@ export function getEvent(locale: Locale, slug: string): ResolvedEvent | null {
 export function getAllEventSlugs(): string[] {
   return eventsMeta.map((e) => e.slug);
 }
+
+/** Slugs worth listing in the sitemap: past one-off events are left out. */
+export function getListedEventSlugs(today?: string): string[] {
+  return eventsMeta.filter((m) => !isPastOneOff(m, today)).map((e) => e.slug);
+}
