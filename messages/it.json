@@ -427,7 +427,7 @@
         },
         "bank": {
           "title": "Bonifico bancario",
-          "body": "Preferisci un bonifico diretto? Contattaci per le coordinate bancarie e le istruzioni."
+          "body": "Le coordinate per il bonifico saranno disponibili a breve. Nel frattempo puoi donare online con carta, o scriverci per qualsiasi domanda."
         }
       }
     },
@@ -472,11 +472,11 @@
       },
       "contactAlso": "Domande, o preferisci un altro modo per donare? Scrivi a",
       "contactOnly": "Per donare con bonifico, scrivici e ti risponderemo con le nostre coordinate bancarie:",
-      "mailSubject": "Donazione Giving Tuesday",
-      "thanks": "Grazie per la pazienza e per la tua generosità.",
+      "mailSubject": "Domanda su una donazione",
+      "thanks": "Grazie per la tua generosità.",
       "online": {
         "title": "Dona online in sicurezza",
-        "body": "Scegli l'importo sulla nostra pagina sicura Stripe. Accettiamo carte, Apple Pay e Google Pay.",
+        "body": "Scegli l'importo sulla nostra pagina sicura Stripe e dona con carta.",
         "button": "Dona ora"
       }
     }
