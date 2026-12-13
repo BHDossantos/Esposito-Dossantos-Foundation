@@ -8,7 +8,6 @@ import FinalCTA from '@/components/sections/FinalCTA';
 import { getAllPosts, getAllSlugs, getPost } from '@/content/posts';
 import type { Locale } from '@/i18n/routing';
 import { baseUrl, breadcrumbSchema, localizedUrl } from '@/lib/schema';
-import { shareTitle } from '@/lib/metadata';
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -22,7 +21,10 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const post = getPost(locale as Locale, slug);
   if (!post) return {};
-  const social = await shareTitle(locale, post.title);
+  // Link previews get the Foundation's name too (the tab-title template
+  // doesn't apply to Open Graph / Twitter titles).
+  const tMeta = await getTranslations({ locale, namespace: 'meta' });
+  const social = `${post.title} | ${tMeta('siteName')}`;
   return {
     title: post.title,
     description: post.excerpt,

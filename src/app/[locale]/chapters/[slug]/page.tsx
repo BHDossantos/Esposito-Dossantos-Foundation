@@ -7,7 +7,6 @@ import FinalCTA from '@/components/sections/FinalCTA';
 import { getAllChapterSlugs, getChapter } from '@/content/chapters';
 import type { Locale } from '@/i18n/routing';
 import { breadcrumbSchema } from '@/lib/schema';
-import { shareTitle } from '@/lib/metadata';
 
 export function generateStaticParams() {
   return getAllChapterSlugs().map((slug) => ({ slug }));
@@ -21,10 +20,13 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const chapter = getChapter(locale as Locale, slug);
   if (!chapter) return {};
+  // Link previews get the Foundation's name too (the tab-title template
+  // doesn't apply to Open Graph titles).
+  const tMeta = await getTranslations({ locale, namespace: 'meta' });
   return {
     title: chapter.name,
     description: chapter.tagline,
-    openGraph: { title: await shareTitle(locale, chapter.name), description: chapter.tagline }
+    openGraph: { title: `${chapter.name} | ${tMeta('siteName')}`, description: chapter.tagline }
   };
 }
 
