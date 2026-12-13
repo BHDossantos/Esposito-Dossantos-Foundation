@@ -1499,6 +1499,7 @@
       "videosLabel": "Enlaces a tus videos de interpretación",
       "videosHelp": "Pega de tres a cinco enlaces (YouTube, Google Drive, Vimeo o Instagram). Asegúrate de que podamos ver cada enlace. Cada uno debe mostrarte tocando una pieza o un arreglo.",
       "videoPlaceholder": "https://…",
+      "videoSlotLabel": "Enlace al video de interpretación {number}",
       "optional": "opcional",
       "videoRequired": "Por favor, agrega al menos tres enlaces de video.",
       "submit": "Enviar audición",

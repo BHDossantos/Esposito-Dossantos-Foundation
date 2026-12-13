@@ -128,7 +128,7 @@ export default function AuditionForm() {
           {VIDEO_SLOTS.map((i) => (
             <div key={i}>
               <label htmlFor={`au-video-${i}`} className="sr-only">
-                {`${i + 1}`}
+                {t('videoSlotLabel', { number: i + 1 })}
               </label>
               <div className="flex items-center gap-2">
                 <span className="w-6 shrink-0 text-center text-sm font-semibold text-champagne-dark">

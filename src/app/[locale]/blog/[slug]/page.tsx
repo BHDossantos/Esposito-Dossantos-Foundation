@@ -8,6 +8,7 @@ import FinalCTA from '@/components/sections/FinalCTA';
 import { getAllPosts, getAllSlugs, getPost } from '@/content/posts';
 import type { Locale } from '@/i18n/routing';
 import { baseUrl, breadcrumbSchema, localizedUrl } from '@/lib/schema';
+import { shareTitle } from '@/lib/metadata';
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -21,11 +22,12 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const post = getPost(locale as Locale, slug);
   if (!post) return {};
+  const social = await shareTitle(locale, post.title);
   return {
     title: post.title,
     description: post.excerpt,
-    openGraph: { type: 'article', title: post.title, description: post.excerpt },
-    twitter: { title: post.title, description: post.excerpt }
+    openGraph: { type: 'article', title: social, description: post.excerpt },
+    twitter: { title: social, description: post.excerpt }
   };
 }
 

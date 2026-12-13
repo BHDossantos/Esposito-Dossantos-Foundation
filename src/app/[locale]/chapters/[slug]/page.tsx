@@ -7,6 +7,7 @@ import FinalCTA from '@/components/sections/FinalCTA';
 import { getAllChapterSlugs, getChapter } from '@/content/chapters';
 import type { Locale } from '@/i18n/routing';
 import { breadcrumbSchema } from '@/lib/schema';
+import { shareTitle } from '@/lib/metadata';
 
 export function generateStaticParams() {
   return getAllChapterSlugs().map((slug) => ({ slug }));
@@ -23,7 +24,7 @@ export async function generateMetadata({
   return {
     title: chapter.name,
     description: chapter.tagline,
-    openGraph: { title: chapter.name, description: chapter.tagline }
+    openGraph: { title: await shareTitle(locale, chapter.name), description: chapter.tagline }
   };
 }
 
