@@ -5,9 +5,13 @@ import { Link } from '@/i18n/navigation';
 import { Section } from '@/components/Section';
 import RsvpForm from '@/components/forms/RsvpForm';
 import { CalendarIcon } from '@/components/Icons';
-import { getAllEventSlugs, getEvent } from '@/content/events';
+import { getAllEventSlugs, getEvent, isPastOneOff } from '@/content/events';
 import type { Locale } from '@/i18n/routing';
 import { breadcrumbSchema } from '@/lib/schema';
+
+// Re-render daily so a one-off event switches to "past" (and its RSVP form
+// closes) the day after it happens, without waiting for a new deploy.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return getAllEventSlugs().map((slug) => ({ slug }));
@@ -40,6 +44,8 @@ export default async function EventPage({
   if (!event) notFound();
 
   const t = await getTranslations('events');
+  // A one-off event whose date has passed keeps its page but takes no RSVPs.
+  const past = isPastOneOff(event);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -68,7 +74,7 @@ export default async function EventPage({
               ← {t('allEvents')}
             </Link>
             <span className="mt-6 inline-block rounded-full bg-champagne px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy-900">
-              {t(`status.${event.status}`)}
+              {past ? t('status.past') : t(`status.${event.status}`)}
             </span>
             <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.1] text-ivory sm:text-5xl">
               {event.title}
@@ -115,11 +121,26 @@ export default async function EventPage({
           </div>
 
           <div className="lg:col-span-5">
-            <h2 className="text-2xl">{t('detail.rsvpTitle')}</h2>
-            <p className="mt-2 text-softgray">{t('detail.rsvpIntro')}</p>
-            <div className="mt-5">
-              <RsvpForm eventSlug={event.slug} eventTitle={event.title} />
-            </div>
+            {past ? (
+              <>
+                <h2 className="text-2xl">{t('detail.pastTitle')}</h2>
+                <p className="mt-2 text-softgray">{t('detail.pastBody')}</p>
+                <Link
+                  href="/events"
+                  className="mt-5 inline-block text-sm font-semibold text-champagne-dark hover:text-navy"
+                >
+                  {t('detail.pastCta')} →
+                </Link>
+              </>
+            ) : (
+              <>
+                <h2 className="text-2xl">{t('detail.rsvpTitle')}</h2>
+                <p className="mt-2 text-softgray">{t('detail.rsvpIntro')}</p>
+                <div className="mt-5">
+                  <RsvpForm eventSlug={event.slug} eventTitle={event.title} />
+                </div>
+              </>
+            )}
           </div>
         </div>
       </Section>

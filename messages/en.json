@@ -648,14 +648,18 @@
     "status": {
       "open": "Open",
       "soon": "Coming soon",
-      "recurring": "Recurring"
+      "recurring": "Recurring",
+      "past": "Past event"
     },
     "detail": {
       "aboutTitle": "About this event",
       "whenLabel": "When",
       "whereLabel": "Where",
       "rsvpTitle": "Reserve your place",
-      "rsvpIntro": "Tell us you're coming and we'll keep you updated with the details."
+      "rsvpIntro": "Tell us you're coming and we'll keep you updated with the details.",
+      "pastTitle": "This event has taken place",
+      "pastBody": "Thank you to everyone who took part. RSVPs for this event are closed; see what is coming up next.",
+      "pastCta": "See upcoming events"
     }
   },
   "blog": {

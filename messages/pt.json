@@ -648,14 +648,18 @@
     "status": {
       "open": "Aberto",
       "soon": "Em breve",
-      "recurring": "Recorrente"
+      "recurring": "Recorrente",
+      "past": "Evento passado"
     },
     "detail": {
       "aboutTitle": "Sobre o evento",
       "whenLabel": "Quando",
       "whereLabel": "Onde",
       "rsvpTitle": "Reserve o seu lugar",
-      "rsvpIntro": "Diga-nos que vem e manteremos você informado com os detalhes."
+      "rsvpIntro": "Diga-nos que vem e manteremos você informado com os detalhes.",
+      "pastTitle": "Este evento já aconteceu",
+      "pastBody": "Obrigado a todos que participaram. As inscrições para este evento estão encerradas; veja o que vem a seguir.",
+      "pastCta": "Ver próximos eventos"
     }
   },
   "blog": {
