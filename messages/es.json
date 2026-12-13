@@ -454,7 +454,7 @@
         },
         "cancel": {
           "q": "¿Puedo cancelar una donación recurrente?",
-          "a": "Por supuesto. Puedes gestionar o cancelar tu donación recurrente en cualquier momento; solo contáctanos o utiliza tu cuenta de donante."
+          "a": "Por supuesto. Puedes cambiar o cancelar tu donación recurrente en cualquier momento; solo contáctanos y nos encargaremos."
         }
       }
     },
@@ -1586,6 +1586,8 @@
     "notConfigured": "El apadrinamiento en línea aún no está disponible — vuelve pronto o contáctanos para configurar tu aporte.",
     "error": "Algo salió mal. Inténtalo de nuevo.",
     "cancelNote": "Pago mensual seguro a través de Stripe. Pausa o cancela cuando quieras.",
+    "contactCta": "Contáctanos para apadrinar",
+    "pausedNote": "Los pagos con tarjeta en línea están en pausa por ahora. Para empezar un apadrinamiento mensual, contáctanos y lo organizaremos contigo.",
     "oneTime": {
       "title": "¿Prefieres dar una sola vez?",
       "body": "Una donación única de cualquier monto también hace una diferencia real.",
@@ -1600,6 +1602,10 @@
       "s2": {
         "t": "Dona de forma segura",
         "d": "Completa tu aporte a través de nuestro checkout seguro de Stripe."
+      },
+      "s2Paused": {
+        "t": "Ponte en contacto",
+        "d": "Contáctanos y organizaremos contigo tu aporte mensual."
       },
       "s3": {
         "t": "Mantente conectado",
