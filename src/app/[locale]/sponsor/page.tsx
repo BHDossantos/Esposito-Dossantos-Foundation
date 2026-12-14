@@ -7,6 +7,7 @@ import { Section } from '@/components/Section';
 import Reveal from '@/components/Reveal';
 import SponsorTiers from '@/components/forms/SponsorTiers';
 import { buildPageMetadata } from '@/lib/metadata';
+import { CARD_GIVING_PAUSED } from '@/lib/givingFallback';
 
 export async function generateMetadata({
   params
@@ -30,6 +31,9 @@ export default async function SponsorPage({
 function SponsorContent() {
   const t = useTranslations('sponsor');
   const steps = ['s1', 's2', 's3'] as const;
+  // While card giving is paused, step 2 says to contact us instead of
+  // promising a Stripe checkout.
+  const step = (s: (typeof steps)[number]) => (CARD_GIVING_PAUSED && s === 's2' ? 's2Paused' : s);
 
   return (
     <>
@@ -44,7 +48,7 @@ function SponsorContent() {
         </div>
 
         <Reveal className="mx-auto mt-12 max-w-3xl">
-          <SponsorTiers />
+          <SponsorTiers paused={CARD_GIVING_PAUSED} />
         </Reveal>
 
         <Reveal className="mx-auto mt-10 max-w-2xl">
@@ -66,8 +70,8 @@ function SponsorContent() {
                 <span className="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-champagne font-serif text-sm font-semibold text-champagne-dark">
                   {i + 1}
                 </span>
-                <p className="mt-4 font-medium text-navy">{t(`how.${s}.t`)}</p>
-                <p className="mt-2 text-sm text-softgray">{t(`how.${s}.d`)}</p>
+                <p className="mt-4 font-medium text-navy">{t(`how.${step(s)}.t`)}</p>
+                <p className="mt-2 text-sm text-softgray">{t(`how.${step(s)}.d`)}</p>
               </div>
             </Reveal>
           ))}

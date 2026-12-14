@@ -454,7 +454,7 @@
         },
         "cancel": {
           "q": "Can I cancel a recurring gift?",
-          "a": "Of course. You can manage or cancel your recurring donation at any time — just contact us or use your donor account."
+          "a": "Of course. You can change or cancel your recurring donation at any time — just contact us and we'll take care of it."
         }
       }
     },
@@ -1590,6 +1590,8 @@
     "notConfigured": "Online sponsorship isn't available just yet — please check back soon, or contact us to set up your gift.",
     "error": "Something went wrong. Please try again.",
     "cancelNote": "Secure monthly payment through Stripe. Pause or cancel anytime.",
+    "contactCta": "Contact us to sponsor",
+    "pausedNote": "Online card payments are paused for now. To start a monthly sponsorship, contact us and we'll set it up with you.",
     "oneTime": {
       "title": "Prefer to give once?",
       "body": "A one-time gift of any size still makes a real difference.",
@@ -1604,6 +1606,10 @@
       "s2": {
         "t": "Give securely",
         "d": "Complete your gift through our secure Stripe checkout."
+      },
+      "s2Paused": {
+        "t": "Get in touch",
+        "d": "Contact us and we'll set up your monthly gift with you."
       },
       "s3": {
         "t": "Stay connected",

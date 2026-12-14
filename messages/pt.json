@@ -454,7 +454,7 @@
         },
         "cancel": {
           "q": "Posso cancelar um donativo recorrente?",
-          "a": "Claro que sim. Pode gerir ou cancelar o seu donativo recorrente a qualquer momento — basta contactar-nos ou utilizar a sua conta de doador."
+          "a": "Claro que sim. Pode alterar ou cancelar o seu donativo recorrente a qualquer momento — basta contactar-nos e tratamos disso."
         }
       }
     },
@@ -1590,6 +1590,8 @@
     "notConfigured": "O apadrinhamento on-line ainda não está disponível — volte em breve ou entre em contato para configurar a sua contribuição.",
     "error": "Algo deu errado. Tente novamente.",
     "cancelNote": "Pagamento mensal seguro via Stripe. Pause ou cancele quando quiser.",
+    "contactCta": "Fale conosco para apadrinhar",
+    "pausedNote": "Os pagamentos on-line com cartão estão pausados por enquanto. Para começar um apadrinhamento mensal, fale conosco e nós o configuramos com você.",
     "oneTime": {
       "title": "Prefere contribuir uma única vez?",
       "body": "Uma contribuição única de qualquer valor também faz uma diferença real.",
@@ -1604,6 +1606,10 @@
       "s2": {
         "t": "Contribua com segurança",
         "d": "Conclua sua contribuição pelo nosso checkout seguro da Stripe."
+      },
+      "s2Paused": {
+        "t": "Entre em contato",
+        "d": "Fale conosco e configuramos com você a sua contribuição mensal."
       },
       "s3": {
         "t": "Fique por perto",

@@ -454,7 +454,7 @@
         },
         "cancel": {
           "q": "Posso annullare una donazione ricorrente?",
-          "a": "Certamente. Puoi gestire o annullare la tua donazione ricorrente in qualsiasi momento: contattaci o utilizza il tuo account donatore."
+          "a": "Certamente. Puoi modificare o annullare la tua donazione ricorrente in qualsiasi momento: contattaci e ce ne occuperemo noi."
         }
       }
     },
@@ -1590,6 +1590,8 @@
     "notConfigured": "Il sostegno online non è ancora disponibile — torna presto oppure contattaci per attivare il tuo contributo.",
     "error": "Qualcosa è andato storto. Riprova.",
     "cancelNote": "Pagamento mensile sicuro tramite Stripe. Sospendi o annulla quando vuoi.",
+    "contactCta": "Contattaci per sostenere",
+    "pausedNote": "I pagamenti online con carta sono momentaneamente sospesi. Per avviare un sostegno mensile, contattaci e lo attiveremo insieme.",
     "oneTime": {
       "title": "Preferisci donare una volta sola?",
       "body": "Una donazione una tantum di qualsiasi importo fa comunque una differenza reale.",
@@ -1604,6 +1606,10 @@
       "s2": {
         "t": "Dona in sicurezza",
         "d": "Completa il tuo contributo tramite il nostro checkout sicuro Stripe."
+      },
+      "s2Paused": {
+        "t": "Contattaci",
+        "d": "Scrivici e attiveremo insieme il tuo contributo mensile."
       },
       "s3": {
         "t": "Resta in contatto",
