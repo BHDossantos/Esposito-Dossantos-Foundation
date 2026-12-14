@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
-import { studentApplicationSchema, recordLead } from '@/lib/leads';
-import { notifyTeam, submissionHtml } from '@/lib/email';
+import { studentApplicationSchema } from '@/lib/leads';
+import { captureLead, captured } from '@/lib/captureLead';
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -26,18 +26,17 @@ export async function POST(request: Request) {
   const data = { ...parsed.data };
   delete (data as { company?: string }).company;
 
-  try {
-    await recordLead({
+  const result = await captureLead(
+    {
       source: 'studentApplication',
       category: 'student',
       data,
       receivedAt: new Date().toISOString()
-    });
-
-    // Internal copy for the team (no-op unless configured).
-    await notifyTeam(
-      `New support application — ${data.firstName} ${data.lastName}`,
-      submissionHtml('New support application', {
+    },
+    {
+      subject: `New support application — ${data.firstName} ${data.lastName}`,
+      title: 'New support application',
+      fields: {
         Name: `${data.firstName} ${data.lastName}`,
         Email: data.email,
         Age: data.age,
@@ -47,9 +46,10 @@ export async function POST(request: Request) {
         Situation: data.situation,
         Motivation: data.motivation,
         'How we can help': data.help
-      })
-    );
-  } catch {
+      }
+    }
+  );
+  if (!captured(result)) {
     return NextResponse.json({ ok: false, error: 'Could not process request.' }, { status: 500 });
   }
 

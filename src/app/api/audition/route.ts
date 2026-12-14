@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
-import { auditionSchema, recordLead } from '@/lib/leads';
-import { notifyTeam, submissionHtml } from '@/lib/email';
+import { auditionSchema } from '@/lib/leads';
+import { captureLead, captured } from '@/lib/captureLead';
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -26,27 +26,27 @@ export async function POST(request: Request) {
   const data = { ...parsed.data };
   delete (data as { company?: string }).company;
 
-  try {
-    await recordLead({
+  const result = await captureLead(
+    {
       source: 'audition',
       category: 'artist',
       data,
       receivedAt: new Date().toISOString()
-    });
-
-    // Internal copy for the team (no-op unless configured).
-    await notifyTeam(
-      `New audition — ${data.firstName} ${data.lastName} (${data.instrument})`,
-      submissionHtml('New audition submission', {
+    },
+    {
+      subject: `New audition — ${data.firstName} ${data.lastName} (${data.instrument})`,
+      title: 'New audition submission',
+      fields: {
         Name: `${data.firstName} ${data.lastName}`,
         Email: data.email,
         Instrument: data.instrument,
         Title: data.title,
         About: data.summary,
         Videos: data.videos
-      })
-    );
-  } catch {
+      }
+    }
+  );
+  if (!captured(result)) {
     return NextResponse.json({ ok: false, error: 'Could not process request.' }, { status: 500 });
   }
 
