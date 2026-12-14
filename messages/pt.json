@@ -1503,6 +1503,7 @@
       "videosLabel": "Links dos seus vídeos de apresentação",
       "videosHelp": "Cole de três a cinco links (YouTube, Google Drive, Vimeo ou Instagram). Verifique se cada link pode ser visto por nós. Cada um deve mostrar você tocando uma peça ou um arranjo.",
       "videoPlaceholder": "https://…",
+      "videoSlotLabel": "Link do vídeo de apresentação {number}",
       "optional": "opcional",
       "videoRequired": "Por favor, adicione pelo menos três links de vídeo.",
       "submit": "Enviar audição",

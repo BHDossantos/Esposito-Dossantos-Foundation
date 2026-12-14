@@ -21,11 +21,15 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const post = getPost(locale as Locale, slug);
   if (!post) return {};
+  // Link previews get the Foundation's name too (the tab-title template
+  // doesn't apply to Open Graph / Twitter titles).
+  const tMeta = await getTranslations({ locale, namespace: 'meta' });
+  const social = `${post.title} | ${tMeta('siteName')}`;
   return {
     title: post.title,
     description: post.excerpt,
-    openGraph: { type: 'article', title: post.title, description: post.excerpt },
-    twitter: { title: post.title, description: post.excerpt }
+    openGraph: { type: 'article', title: social, description: post.excerpt },
+    twitter: { title: social, description: post.excerpt }
   };
 }
 

@@ -1503,6 +1503,7 @@
       "videosLabel": "Link ai tuoi video di esibizione",
       "videosHelp": "Incolla da tre a cinque link (YouTube, Google Drive, Vimeo o Instagram). Assicurati che ogni link sia visibile da noi. Ciascuno dovrebbe mostrarti mentre suoni un brano o un arrangiamento.",
       "videoPlaceholder": "https://…",
+      "videoSlotLabel": "Link al video di esibizione {number}",
       "optional": "facoltativo",
       "videoRequired": "Aggiungi almeno tre link ai video.",
       "submit": "Invia l'audizione",

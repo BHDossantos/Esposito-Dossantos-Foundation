@@ -1503,6 +1503,7 @@
       "videosLabel": "Links to your performance videos",
       "videosHelp": "Paste three to five links (YouTube, Google Drive, Vimeo, or Instagram). Please make sure each link can be viewed by us. Each should show you playing a piece or an arrangement.",
       "videoPlaceholder": "https://…",
+      "videoSlotLabel": "Performance video link {number}",
       "optional": "optional",
       "videoRequired": "Please add at least three video links.",
       "submit": "Submit audition",
