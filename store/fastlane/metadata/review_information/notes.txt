@@ -1,0 +1,11 @@
+The Esposito–Dossantos Foundation app gives supporters, students and volunteers one place to follow the Foundation's programs, apply for scholarships, offer to volunteer and contact the team, in English, Italian, Portuguese and Spanish (language switcher in the menu).
+
+No sign-in is needed. Every screen in this review can be reached without an account. The optional donor and sponsor areas use a one-time email link and only show a donor's own giving history; they do not create an account inside the app.
+
+The app does not show ads, does not track users and does not use analytics SDKs.
+
+Suggested path: Home > menu > Programs > Scholarships (application form) > Volunteer > Transparency > Contact.
+
+Please do not submit the scholarship, volunteer or contact forms with test data; they reach the Foundation's real team. If you need to test a form, write "App Review test" in the message so the team can discard it.
+
+Contact for review questions: see the App Review contact details on this submission.

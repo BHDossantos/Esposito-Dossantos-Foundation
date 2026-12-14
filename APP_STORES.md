@@ -1,14 +1,17 @@
 # Publishing the mobile apps (iOS + Android)
 
 > Read [mobile validation and release gates](docs/MOBILE_READINESS.md) first.
+> Listing text, privacy answers, screenshots and the one-command metadata push
+> are in [`store/`](store/README.md).
 > The unsigned validation workflow does not publish. The older release recipes
 > below are not proof that offline behavior, push delivery, signing, or store
 > readiness has been verified.
 
 The Esposito–Dossantos Foundation mobile apps are a **Capacitor** native shell around the
 live website. The app opens the deployed site (`https://espositodossantosfoundation.org`)
-inside a native container and adds native capabilities (push notifications,
-offline fallback). Because the content is loaded from the live site,
+inside a native container. Native parts today: the Android Back button, an
+offline fallback page and native icons/splash. The push-notifications plugin is
+installed but not switched on (the app never asks for permission). Because the content is loaded from the live site,
 **content/design updates ship instantly with no app-store resubmission** — you
 only rebuild the app when native code changes.
 

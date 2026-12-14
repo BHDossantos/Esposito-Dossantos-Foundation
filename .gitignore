@@ -43,3 +43,9 @@ next-env.d.ts
 *.jks
 google-services.json
 GoogleService-Info.plist
+
+# Store screenshots are workflow artifacts, not source files
+/store/screenshots/out/
+/store/fastlane/screenshots/
+/store/fastlane/metadata/android/*/images/
+/store/screenshots/node_modules/

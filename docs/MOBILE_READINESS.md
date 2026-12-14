@@ -58,23 +58,29 @@ website and capture results for:
   production. Evaluate bundled UI plus a remote API before claiming a supported
   production architecture; do not silently switch this server-rendered app to
   static export. See [Capacitor config](https://capacitorjs.com/docs/config).
-- **Offline experience:** the local page exists, but `server.errorPath` is not
-  configured. Do not assume `webDir` alone guarantees fallback when the remote
-  site is unreachable. This requires native error/retry implementation and
-  device verification, not merely a passing resource test.
-- **Push:** `NativeBridge` requests permission/registers but has no token
-  persistence/provider delivery integration. APNs/FCM configuration and
-  end-to-end delivery are still required. Also verify listener cleanup and
-  back-button behavior across remounts.
-- **Existing Codemagic release recipes:** still use Node 20 / Java 17, tolerate
-  generation errors with `|| true`, and assume a CocoaPods workspace although
-  Capacitor 8 generates SPM by default. These release recipes are not executed
-  by this validation change; repair and explicitly approve them before use.
+- **Offline experience:** `capacitor.config.ts` now sets `server.errorPath`
+  to the bundled `native/www/index.html` (checked 2026-12-03). It still needs
+  device verification (airplane mode on cold start and mid-session) before it
+  is described as working.
+- **Push:** `@capacitor/push-notifications` is installed and configured, but
+  `NativeBridge` only handles the Android Back button; it never asks for
+  notification permission or registers (checked 2026-12-03). There is no token
+  storage or APNs/FCM delivery. Either finish push end to end or remove the
+  plugin before a store release: on Android it pulls in Firebase Messaging, and
+  on iOS an unused push plugin can trigger App Store Connect's missing push
+  entitlement warning. Do not list push as a feature until it works.
+- **Codemagic release recipes:** `codemagic.yaml` now uses Node 22 / Java 21,
+  Swift Package Manager and no `|| true` (checked 2026-12-03). They have still
+  never been run with real signing; the Android bundle is unsigned. Approve
+  them explicitly before use.
 - **Release ownership:** signing, store accounts/app records, version/build
   numbers, screenshots, privacy/data safety declarations, and distribution
   approval remain separate gates. Do not infer account readiness from older
   documentation. A web wrapper or push dependency does not guarantee review
   acceptance or monetization readiness.
+
+Store listing, privacy answers, screenshots and the release commands live in
+[`store/`](../store/README.md).
 
 Toolchain references: [Capacitor 8 migration](https://capacitorjs.com/docs/updating/8-0),
 [environment setup](https://capacitorjs.com/docs/getting-started/environment-setup),
