@@ -33,6 +33,17 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // The Rome benefit moved from 28 Dec to Fri 15 Jan 2027; keep old shared links working.
+  async redirects() {
+    return [
+      { source: '/events/december-benefit-vatican', destination: '/events/rome-benefit-january-2027', permanent: true },
+      {
+        source: '/:locale(en|pt|it|es)/events/december-benefit-vatican',
+        destination: '/:locale/events/rome-benefit-january-2027',
+        permanent: true
+      }
+    ];
+  },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },

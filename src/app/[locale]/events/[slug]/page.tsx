@@ -28,7 +28,9 @@ export async function generateMetadata({
   return {
     title: event.title,
     description: event.summary,
-    openGraph: { type: 'website', title: event.title, description: event.summary }
+    openGraph: { type: 'website', title: event.title, description: event.summary },
+    // A one-off event whose date has passed stays reachable but out of search results.
+    ...(isPastOneOff(event) ? { robots: { index: false } } : {})
   };
 }
 

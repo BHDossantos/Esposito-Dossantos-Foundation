@@ -1,7 +1,7 @@
 import type { EventContent } from './meta';
 
 const es: EventContent = {
-  'december-benefit-vatican': {
+  'rome-benefit-january-2027': {
     dateLabel: '15 de enero de 2027',
     location: 'Roma, Italia',
     title: 'Nuestro Primer Evento — con las Hermanas del Vaticano',
@@ -24,7 +24,7 @@ const es: EventContent = {
     ]
   },
   'charity-concert-series': {
-    dateLabel: 'A partir de septiembre de 2026 · Temporada',
+    dateLabel: 'Fechas por anunciar · Temporada',
     location: 'Varias ciudades',
     title: 'Serie de Conciertos Benéficos',
     summary: 'Actuaciones de talla mundial que celebran el talento y financian la educación musical.',
@@ -44,7 +44,7 @@ const es: EventContent = {
     ]
   },
   'music-masterclasses': {
-    dateLabel: '12 de julio de 2026 · Trimestral',
+    dateLabel: 'Fechas por anunciar · Trimestral',
     location: 'Presencial y en línea',
     title: 'Clases Magistrales de Música',
     summary: 'Sesiones cercanas en las que grandes artistas guían a la próxima generación.',
