@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { ShareBar, TrendArea } from '@/components/charts/Charts';
 import PrintButton from '@/components/PrintButton';
+import FinalCTA from '@/components/sections/FinalCTA';
 import { pillarIcons } from '@/components/Icons';
 import { buildPageMetadata } from '@/lib/metadata';
 import { allocation, fiscalYear, impactSeries } from '@/content/transparency';
@@ -132,6 +133,11 @@ export default async function AnnualReportPage({
 
         <p className="mt-10 text-center text-xs text-softgray">{td('disclaimer')}</p>
       </article>
+
+      {/* Screen-only next step so readers can act after the report; hidden when printed. */}
+      <div className="no-print">
+        <FinalCTA />
+      </div>
     </div>
   );
 }
