@@ -427,7 +427,7 @@
         },
         "bank": {
           "title": "Transferência Bancária",
-          "body": "Prefere uma transferência direta? Contacte-nos para obter os nossos dados bancários e instruções."
+          "body": "Os dados para transferência estarão disponíveis em breve. Até lá, você pode doar online com cartão ou escrever para nós com qualquer dúvida."
         }
       }
     },
@@ -472,11 +472,11 @@
       },
       "contactAlso": "Dúvidas, ou prefere outra forma de doar? Escreva para",
       "contactOnly": "Para doar por transferência, escreva para nós e responderemos com os nossos dados bancários:",
-      "mailSubject": "Doação Giving Tuesday",
-      "thanks": "Obrigado pela sua paciência e pela sua generosidade.",
+      "mailSubject": "Dúvida sobre uma doação",
+      "thanks": "Obrigado pela sua generosidade.",
       "online": {
         "title": "Doe online com segurança",
-        "body": "Escolha o valor na nossa página segura da Stripe. Aceitamos cartão, Apple Pay e Google Pay.",
+        "body": "Escolha o valor na nossa página segura da Stripe e doe com cartão.",
         "button": "Doe agora"
       }
     }

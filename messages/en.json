@@ -427,7 +427,7 @@
         },
         "bank": {
           "title": "Bank Transfer",
-          "body": "Prefer a direct transfer? Contact us for our banking details and instructions."
+          "body": "Bank transfer details are coming soon. Until then, you can give online by card, or email us with any questions."
         }
       }
     },
@@ -472,11 +472,11 @@
       },
       "contactAlso": "Questions, or prefer another way to give? Email",
       "contactOnly": "To give by bank transfer, email us and we'll reply with our bank details:",
-      "mailSubject": "Giving Tuesday donation",
-      "thanks": "Thank you for your patience and your generosity.",
+      "mailSubject": "Donation question",
+      "thanks": "Thank you for your generosity.",
       "online": {
         "title": "Give securely online",
-        "body": "Choose your amount on our secure Stripe page. Card, Apple Pay and Google Pay are accepted.",
+        "body": "Choose your amount on our secure Stripe page and give by card.",
         "button": "Give now"
       }
     }
