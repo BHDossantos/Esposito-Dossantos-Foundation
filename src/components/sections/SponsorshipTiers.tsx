@@ -32,11 +32,6 @@ export default function SponsorshipTiers() {
                 : 'border-navy/10 bg-warmwhite'
             }`}
           >
-            {tier.featured ? (
-              <span className="mb-3 inline-block self-start rounded-full bg-champagne px-3 py-1 text-[0.65rem] font-bold uppercase tracking-wide text-navy">
-                {t('popular')}
-              </span>
-            ) : null}
             <h3 className={`text-xl ${tier.featured ? 'text-ivory' : ''}`}>{t(`tiers.${tier.key}`)}</h3>
             <p className={`mt-2 font-serif text-2xl font-semibold ${tier.featured ? 'text-champagne-light' : 'text-champagne-dark'}`}>
               {tier.amount}
@@ -58,7 +53,7 @@ export default function SponsorshipTiers() {
             </li>
           ))}
         </ul>
-        <Link href="/contact" className="btn-primary mt-8">
+        <Link href="/contact?type=partnership" className="btn-primary mt-8">
           {t('cta')}
         </Link>
       </div>
