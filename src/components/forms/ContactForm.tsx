@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 
 import { inquiryTypes, contactIntent } from '@/lib/contactIntent';
+import FormErrorFallback from '@/components/forms/FormErrorFallback';
 
 export default function ContactForm({ initialType = 'general' }: { initialType?: string }) {
   const t = useTranslations('contact.form');
@@ -87,9 +88,12 @@ export default function ContactForm({ initialType = 'general' }: { initialType?:
           {status === 'loading' ? t('submitting') : t('submit')}
         </button>
         {status === 'error' ? (
-          <p className="mt-3 text-sm font-medium text-red-700" role="alert">
-            {t('error')}
-          </p>
+          <>
+            <p className="mt-3 text-sm font-medium text-red-700" role="alert">
+              {t('error')}
+            </p>
+            <FormErrorFallback formName="Contact" />
+          </>
         ) : null}
         <p className="mt-3 text-xs text-softgray">{t('privacyNote')}</p>
       </div>

@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 
 import { draftFields, draftKey, readDraft } from '@/lib/applicationDraft';
+import FormErrorFallback from '@/components/forms/FormErrorFallback';
 
 const volunteerInterests = ['music', 'education', 'technology', 'events', 'mentorship', 'admin'] as const;
 const volunteerAvailability = ['weekly', 'monthly', 'events', 'flexible'] as const;
@@ -174,9 +175,12 @@ export default function ApplicationForm({ kind }: { kind: 'volunteer' | 'scholar
           {status === 'loading' ? a('submitting') : a('submit')}
         </button>
         {status === 'error' ? (
-          <p className="mt-3 text-sm font-medium text-red-700" role="alert">
-            {a('error')}
-          </p>
+          <>
+            <p className="mt-3 text-sm font-medium text-red-700" role="alert">
+              {a('error')}
+            </p>
+            <FormErrorFallback formName={kind === 'volunteer' ? 'Volunteer' : 'Scholarship'} />
+          </>
         ) : null}
         <p className="mt-3 text-xs text-softgray">{a('consent')}</p>
       </div>
