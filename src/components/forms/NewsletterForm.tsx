@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
+import FormErrorFallback from '@/components/forms/FormErrorFallback';
 
 const interests = ['donor', 'volunteer', 'artist', 'student', 'school', 'sponsor', 'media'] as const;
 
@@ -97,9 +98,12 @@ export default function NewsletterForm() {
           {status === 'loading' ? t('submitting') : t('submit')}
         </button>
         {status === 'error' ? (
-          <p className="mt-3 text-sm font-medium text-red-700" role="alert">
-            {t('error')}
-          </p>
+          <>
+            <p className="mt-3 text-sm font-medium text-red-700" role="alert">
+              {t('error')}
+            </p>
+            <FormErrorFallback formName="Newsletter" />
+          </>
         ) : null}
         <p className="mt-3 text-xs text-softgray">{t('consent')}</p>
       </div>

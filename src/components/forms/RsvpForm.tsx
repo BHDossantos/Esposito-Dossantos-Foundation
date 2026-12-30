@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
+import FormErrorFallback from '@/components/forms/FormErrorFallback';
 
 export default function RsvpForm({
   eventSlug,
@@ -84,9 +85,12 @@ export default function RsvpForm({
         {status === 'loading' ? t('submitting') : t('submit')}
       </button>
       {status === 'error' ? (
-        <p className="mt-3 text-sm font-medium text-red-700" role="alert">
-          {t('error')}
-        </p>
+        <>
+          <p className="mt-3 text-sm font-medium text-red-700" role="alert">
+            {t('error')}
+          </p>
+          <FormErrorFallback formName="RSVP" />
+        </>
       ) : null}
       <p className="mt-3 text-center text-xs text-softgray">{t('consent')}</p>
     </form>
