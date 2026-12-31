@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { listLeads, updateLeadFields } from '@/lib/leadStore';
+import { listLeads, storeConfigured, updateLeadFields } from '@/lib/leadStore';
 import { SEQUENCES, stepHtml } from '@/lib/sequences';
 import { emailConfigured, sendEmail } from '@/lib/email';
 
@@ -21,13 +21,20 @@ export async function GET(request: Request) {
     return NextResponse.json({ ok: false, error: 'Unauthorized.' }, { status: 401 });
   }
 
-  if (!emailConfigured()) {
-    return NextResponse.json({ ok: true, skipped: 'email not configured', sent: 0 });
+  if (!storeConfigured()) {
+    return NextResponse.json({ ok: true, skipped: 'store not configured', sent: 0 });
   }
 
+  // Read the database before anything else, even when email is off. This daily
+  // read is the only scheduled activity on the database, and a free Supabase
+  // project pauses after about a week without any, which breaks every form.
   const leads = await listLeads(1000);
   if (leads === null) {
-    return NextResponse.json({ ok: true, skipped: 'store not configured', sent: 0 });
+    return NextResponse.json({ ok: false, error: 'Lead store unavailable.' }, { status: 503 });
+  }
+
+  if (!emailConfigured()) {
+    return NextResponse.json({ ok: true, skipped: 'email not configured', processed: leads.length, sent: 0 });
   }
 
   const now = Date.now();
