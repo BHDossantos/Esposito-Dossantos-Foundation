@@ -7,7 +7,7 @@ export default async function Footer() {
   const t = await getTranslations('footer');
   const tn = await getTranslations('nav');
 
-  const year = '2026';
+  const year = new Date().getUTCFullYear();
   const socialLinks = getSocialLinks();
 
   const columns = [
@@ -121,7 +121,7 @@ export default async function Footer() {
               {t('newsletterTitle')}
             </h3>
             <p className="mt-5 text-sm text-ivory/70">{t('newsletterCopy')}</p>
-            <Link href="/contact" className="mt-4 inline-block text-sm font-semibold text-champagne-light hover:text-champagne">
+            <Link href="/#newsletter" className="mt-4 inline-block text-sm font-semibold text-champagne-light hover:text-champagne">
               {t('joinCta')} →
             </Link>
           </div>

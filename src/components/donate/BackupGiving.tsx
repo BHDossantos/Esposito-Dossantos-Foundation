@@ -1,11 +1,20 @@
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 import { backupGiving } from '@/lib/givingFallback';
 
 const CONTACT_EMAIL = 'info@espositodossantosfoundation.org';
 
+// The same representative unit costs shown on the home page donate section.
+const IMPACT_POINTS = ['materials', 'mentorship', 'music', 'student'] as const;
+
 // Shown on /donate in place of the card form while card giving is paused.
-export default function BackupGiving() {
+// showImpact adds the "what a gift does" list next to the button (used on
+// /donate; the home page already lists these points beside the panel).
+export default function BackupGiving({ showImpact = false }: { showImpact?: boolean }) {
   const t = useTranslations('donate.backup');
+  const tImpact = useTranslations('donate.form.impact');
+  const tPoints = useTranslations('home.donate.points');
+  const tAllocation = useTranslations('impact.allocation');
   const { stripeLinkUrl, paypalUrl, bank } = backupGiving();
   const hasOption = Boolean(stripeLinkUrl || paypalUrl || bank);
 
@@ -19,6 +28,23 @@ export default function BackupGiving() {
           <a href={stripeLinkUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center">
             {t('online.button')}
           </a>
+        </div>
+      ) : null}
+
+      {showImpact ? (
+        <div className="mt-6 rounded-xl border border-navy/10 bg-ivory p-5">
+          <p className="text-xs font-semibold uppercase tracking-widest2 text-champagne-dark">{tImpact('title')}</p>
+          <ul className="mt-3 space-y-2">
+            {IMPACT_POINTS.map((k) => (
+              <li key={k} className="flex items-start gap-3 text-sm text-navy">
+                <span className="mt-0.5 flex h-5 w-5 flex-none items-center justify-center rounded-full bg-champagne/20 text-xs font-semibold text-champagne-dark" aria-hidden="true">
+                  ✓
+                </span>
+                <span>{tPoints(k)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-softgray">{tImpact('note')}</p>
         </div>
       ) : null}
 
@@ -44,7 +70,13 @@ export default function BackupGiving() {
         </div>
       ) : null}
 
-      <p className="mt-6 text-sm text-navy/80">
+      <p className="mt-6 text-sm">
+        <Link href="/transparency" className="font-medium text-champagne-dark underline">
+          {tAllocation('title')} →
+        </Link>
+      </p>
+
+      <p className="mt-4 text-sm text-navy/80">
         {hasOption ? t('contactAlso') : t('contactOnly')}{' '}
         <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(t('mailSubject'))}`} className="font-medium text-champagne-dark underline">
           {CONTACT_EMAIL}

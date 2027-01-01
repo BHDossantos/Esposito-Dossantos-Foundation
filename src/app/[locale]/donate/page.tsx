@@ -41,7 +41,7 @@ function DonateContent() {
             <h2 className="text-2xl">{t('give.title')}</h2>
             <p className="mt-3 text-softgray">{t('give.intro')}</p>
             <div className="mt-6">
-              {CARD_GIVING_PAUSED ? <BackupGiving /> : <DonateForm />}
+              {CARD_GIVING_PAUSED ? <BackupGiving showImpact /> : <DonateForm />}
             </div>
           </Reveal>
 
