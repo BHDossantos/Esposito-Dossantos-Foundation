@@ -7,7 +7,7 @@ export default async function Footer() {
   const t = await getTranslations('footer');
   const tn = await getTranslations('nav');
 
-  const year = '2026';
+  const year = new Date().getUTCFullYear();
   const socialLinks = getSocialLinks();
 
   const columns = [
